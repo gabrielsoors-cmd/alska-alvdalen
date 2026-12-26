@@ -1,27 +1,31 @@
 # Älska Älvdalen — webbplats
 
 Statisk sajt (ren HTML/CSS/JS, inget byggsteg), byggd mobil-först efter
-`Alska_Grafisk_manual_2015.pdf` och mötet 26 oktober 2026. Hostas på GitHub
+`Alska_Grafisk_manual_2015.pdf`, Vintermagasinet 2026 och mötet 26 oktober 2026. Hostas på GitHub
 Pages (`CNAME` = alskaalvdalen.com).
 
 ## Sidor
 
-- `index.html` — Hem: tre ingångar (flytta hit, se och göra, boende)
-- `se-och-gora.html` — Aktiviteter, sevärt, evenemang
-- `flytta-hit.html` — Varför flytta hit, jobb, driva eget, skolor
-- `boende.html` — Hyra, köpa/bygga, prova på
-- `om-alvdalen.html` — Byarna runt Älvdalen och kulturen
-- `alska-alvdalen.html` — Föreningen: vision, idéråd, magasin, Creativet
-- `kontakt.html` — Kontakt, medlemskap (diskret), formulär (mailto)
-- `om.html` — Omdirigering till `alska-alvdalen.html`
+- `index.html` – Hem, upplagd som magasinets omslag och innehållssida
+- `se-och-gora.html` – Aktiviteter, evenemang, planera besöket
+- `vintermagasinet.html` – Magasinet: brev, innehåll, Älvdalsbingo, redaktion
+- `vintertips.html` – 14 vintertips (magasinet s. 4–5)
+- `nastgards.html` – Utflykter utanför Älvdalen (s. 10–11)
+- `pa-glid-i-byarna.html` – Spårguide (s. 14–15)
+- `flytta-hit.html` – Varför flytta hit, jobb, driva eget, skolor
+- `boende.html` – Hyra, köpa/bygga, prova på, fritidshus
+- `om-alvdalen.html` – Byarna och människorna
+- `alska-alvdalen.html` – Föreningen: vision, idéråd, magasin, Creativet
+- `kontakt.html` – Kontakt, medlemskap (diskret), formulär (mailto)
+- `om.html` – Omdirigering till `alska-alvdalen.html`
 
-## Varumärke
+## Varumärke och formspråk
 
-Färger, typsnitt och formspråk ligger som designtokens överst i
-`assets/css/style.css` (färgerna är de exakta ur manualens avsnitt 3.1).
-Ropa Soft Pro ligger som fontfiler i `assets/fonts/`; brödtexten använder
-EB Garamond som stand-in tills Garamond Premier Pro finns. Se
-`assets/fonts/README.md`.
+Formspråket följer Vintermagasinet 2026: vitt papper, tunga versalrubriker med
+tunn underrubrik, tvåsiffriga nummer, mörka textplattor på blek lila yta och
+foton med raka hörn. Färger och mått ligger överst i `assets/css/style.css`.
+Ropa Soft Pro används till rubriker och Nunito Sans till brödtext, båda från
+`assets/fonts/`. Höj `?v=` på CSS- och JS-länkarna när filerna ändras.
 
 ## Att tänka på
 
@@ -34,3 +38,6 @@ EB Garamond som stand-in tills Garamond Premier Pro finns. Se
   (hyresvärdar, mäklare, avstånd), byarna, skolor/förskolor och film.
 - **Medlemskap och kostnad** läggs till senare; tills vidare hänvisas till
   kontaktsidan.
+- **Magasinets bilder:** foton från andra (Nästgårds) ligger inte på sajten;
+  de behöver fotografernas ja för webben. Omslaget, slädbilden och porträttet
+  är avfotograferade ur trycket och bör bytas mot original.

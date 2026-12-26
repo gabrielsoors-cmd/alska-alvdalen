@@ -1,10 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://alskaalvdalen.com/</loc></url>
-  <url><loc>https://alskaalvdalen.com/se-och-gora.html</loc></url>
-  <url><loc>https://alskaalvdalen.com/flytta-hit.html</loc></url>
-  <url><loc>https://alskaalvdalen.com/boende.html</loc></url>
-  <url><loc>https://alskaalvdalen.com/om-alvdalen.html</loc></url>
-  <url><loc>https://alskaalvdalen.com/alska-alvdalen.html</loc></url>
-  <url><loc>https://alskaalvdalen.com/kontakt.html</loc></url>
+  <url><loc>https://alskaalvdalen.com/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://alskaalvdalen.com/se-och-gora.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://alskaalvdalen.com/vintertips.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://alskaalvdalen.com/pa-glid-i-byarna.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://alskaalvdalen.com/nastgards.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://alskaalvdalen.com/vintermagasinet.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://alskaalvdalen.com/flytta-hit.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://alskaalvdalen.com/boende.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://alskaalvdalen.com/om-alvdalen.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://alskaalvdalen.com/alska-alvdalen.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://alskaalvdalen.com/kontakt.html</loc><lastmod>2026-12-27</lastmod></url>
 </urlset>

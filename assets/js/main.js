@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
       toggle.focus();
     }
   });
-  window.matchMedia('(min-width: 62rem)').addEventListener('change', (e) => {
+  window.matchMedia('(min-width: 66rem)').addEventListener('change', (e) => {
     if (e.matches) setOpen(false);
   });
 });
@@ -60,26 +60,39 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 
-// Reveal-on-scroll — subtil, progressiv upptäckt av innehåll. Respekterar
-// användare som bett om minskad rörelse.
+// Årtal i sidfoten
 document.addEventListener('DOMContentLoaded', () => {
-  const items = document.querySelectorAll('.reveal');
-  if (!items.length) return;
+  const year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
+});
 
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (prefersReducedMotion || !('IntersectionObserver' in window)) {
-    items.forEach((el) => el.classList.add('is-visible'));
-    return;
-  }
+// Älvdalsbingo – kryssade rutor sparas bara i besökarens egen webbläsare.
+document.addEventListener('DOMContentLoaded', () => {
+  const squares = Array.from(document.querySelectorAll('.bingo__grid button'));
+  if (!squares.length) return;
+  const status = document.getElementById('bingo-status');
+  const reset = document.getElementById('bingo-reset');
+  const KEY = 'alvdalsbingo-vinter-2026';
 
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.05, rootMargin: '0px 0px -8% 0px' });
+  let done = [];
+  try { done = JSON.parse(localStorage.getItem(KEY)) || []; } catch { done = []; }
 
-  items.forEach((el) => observer.observe(el));
+  const render = () => {
+    squares.forEach((sq, i) => sq.setAttribute('aria-pressed', String(done.includes(i))));
+    reset.hidden = done.length === 0;
+    if (done.length === 0) status.textContent = 'Tryck på en ruta när du har gjort den.';
+    else if (done.length === squares.length) status.textContent = 'Bingo! Du har upptäckt hela Älvdalen.';
+    else status.textContent = `${done.length} av ${squares.length} upptäckta`;
+  };
+  const save = () => {
+    try { localStorage.setItem(KEY, JSON.stringify(done)); } catch { /* privat läge: fungerar ändå under besöket */ }
+    render();
+  };
+
+  squares.forEach((sq, i) => sq.addEventListener('click', () => {
+    done = done.includes(i) ? done.filter((n) => n !== i) : [...done, i];
+    save();
+  }));
+  reset.addEventListener('click', () => { done = []; save(); squares[0].focus(); });
+  render();
 });
