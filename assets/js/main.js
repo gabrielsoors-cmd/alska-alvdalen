@@ -60,6 +60,28 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 
+// Utfällbara rader: alltid öppna på dator, hopfällda på mobil. En länk som
+// #tips-02 öppnar rätt rad.
+(() => {
+  const folds = document.querySelectorAll('.fold');
+  if (!folds.length) return;
+  const wide = window.matchMedia('(min-width: 60rem)');
+  const openTarget = () => {
+    const el = location.hash && document.getElementById(location.hash.slice(1));
+    if (el && el.matches('.fold')) { el.open = true; el.scrollIntoView(); }
+  };
+  const sync = () => folds.forEach((f) => {
+    f.open = wide.matches;
+    const s = f.querySelector('summary');
+    if (wide.matches) s.tabIndex = -1; else s.removeAttribute('tabindex');
+  });
+  folds.forEach((f) => f.querySelector('summary').addEventListener('click', (e) => { if (wide.matches) e.preventDefault(); }));
+  wide.addEventListener('change', sync);
+  window.addEventListener('hashchange', openTarget);
+  sync();
+  openTarget();
+})();
+
 // Årtal i sidfoten
 document.addEventListener('DOMContentLoaded', () => {
   const year = document.getElementById('year');

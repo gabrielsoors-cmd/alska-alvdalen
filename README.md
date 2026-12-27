@@ -6,7 +6,7 @@ Pages (`CNAME` = alskaalvdalen.com).
 
 ## Sidor
 
-- `index.html` – Hem, upplagd som magasinets omslag och innehållssida
+- `index.html` – Hem: hero med logga och tre knappar, tips, flytta hit, magasin
 - `se-och-gora.html` – Aktiviteter, evenemang, planera besöket
 - `vintermagasinet.html` – Magasinet: brev, innehåll, Älvdalsbingo, redaktion
 - `vintertips.html` – 14 vintertips (magasinet s. 4–5)
@@ -23,7 +23,8 @@ Pages (`CNAME` = alskaalvdalen.com).
 
 Formspråket följer Vintermagasinet 2026: vitt papper, tunga versalrubriker med
 tunn underrubrik, tvåsiffriga nummer, mörka textplattor på blek lila yta och
-foton med raka hörn. Färger och mått ligger överst i `assets/css/style.css`.
+foton med raka hörn. Upplägget är en vanlig hemsida, inte en tidning: korta
+sektioner, tydliga knappar och utfällbara listor (`.fold`) på mobil. Färger och mått ligger överst i `assets/css/style.css`.
 Ropa Soft Pro används till rubriker och Nunito Sans till brödtext, båda från
 `assets/fonts/`. Höj `?v=` på CSS- och JS-länkarna när filerna ändras.
 
@@ -39,5 +40,5 @@ Ropa Soft Pro används till rubriker och Nunito Sans till brödtext, båda från
 - **Medlemskap och kostnad** läggs till senare; tills vidare hänvisas till
   kontaktsidan.
 - **Magasinets bilder:** foton från andra (Nästgårds) ligger inte på sajten;
-  de behöver fotografernas ja för webben. Omslaget, slädbilden och porträttet
+  de behöver fotografernas ja för webben. Omslaget och slädbilden
   är avfotograferade ur trycket och bör bytas mot original.
