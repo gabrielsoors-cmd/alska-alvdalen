@@ -11,6 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
     toggle.setAttribute('aria-expanded', String(open));
     toggle.setAttribute('aria-label', open ? 'Stäng meny' : 'Öppna meny');
     document.documentElement.classList.toggle('nav-open', open);
+    toggle.querySelector('.nav-toggle__text').textContent = open ? 'Stäng' : 'Meny';
   };
 
   toggle.addEventListener('click', () => setOpen(nav.getAttribute('data-open') !== 'true'));
@@ -59,6 +60,13 @@ document.addEventListener('DOMContentLoaded', () => {
       `&body=${encodeURIComponent(body)}`;
   });
 });
+
+// Toppraden: genomskinlig överst på startsidan, vit när man skrollar.
+(() => {
+  const update = () => document.documentElement.classList.toggle('is-scrolled', window.scrollY > 12);
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+})();
 
 // Utfällbara rader: alltid öppna på dator, hopfällda på mobil. En länk som
 // #tips-02 öppnar rätt rad.
