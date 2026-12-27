@@ -42,3 +42,14 @@ Ropa Soft Pro används till rubriker och Nunito Sans till brödtext, båda från
 - **Magasinets bilder:** foton från andra (Nästgårds) ligger inte på sajten;
   de behöver fotografernas ja för webben. Omslaget och slädbilden
   är avfotograferade ur trycket och bör bytas mot original.
+
+## Sökning och delning
+
+- Varje sida har egen titel, metabeskrivning och delningsbild
+  (`assets/img/delning/`, 1200 × 630, samma namn som sidan).
+- Strukturerad data (JSON-LD) ligger i `<head>`: förening, webbplats,
+  brödsmulor samt listor för vintertips, skidspår och utflykter. Ändras
+  en text på sidan ska den ändras där också.
+- `llms.txt` är en kort översikt för AI-tjänster. Google använder den inte.
+- Byts en delningsbild: höj `?v=` i sidans `og:image`, annars visar
+  Facebook och andra den gamla bilden.
